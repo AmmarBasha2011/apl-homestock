@@ -1,0 +1,20 @@
+{
+  "name": "homestock",
+  "package": "homestock",
+  "version": "1.0.0",
+  "title": "مكتبة homestock للغة APL",
+  "description": "مكتبة homestock للغة APL. كلمات عربية للغة APL تلف حزمة homestock.",
+  "entry": "homestock_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "homestock"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "homestock"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-homestock"
+}
